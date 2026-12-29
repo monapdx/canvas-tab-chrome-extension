@@ -1,7 +1,7 @@
 # Canvas Tab
 A local-first Chrome new-tab whiteboard. No build step, accounts, API keys, or remote dependencies.
 
-<img src="https://raw.githubusercontent.com/monapdx/canvas-tab-chrome-extension/refs/heads/main/canvas-tab/banner.png">
+<img src="https://raw.githubusercontent.com/monapdx/canvas-tab-chrome-extension/e4547a5dfbf4360aaa72f291ebe3e75187d788d4/canvas-tab/canvas-tab-animated.svg">
 
 <p align="center"><img src="https://raw.githubusercontent.com/monapdx/canvas-tab-chrome-extension/refs/heads/main/canvas-tab/hot-pink-check.gif" height="100"> <img src="https://raw.githubusercontent.com/monapdx/canvas-tab-chrome-extension/refs/heads/main/canvas-tab/beakers.gif" height="100"> <img src="https://raw.githubusercontent.com/monapdx/canvas-tab-chrome-extension/refs/heads/main/canvas-tab/photo.gif" height="100"></p>
 
